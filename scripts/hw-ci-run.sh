@@ -57,9 +57,7 @@ setup_build() {   # LEG BUILDDIR
         printf '\nIMAGE_FSTYPES:append = " cpio.gz"\nINITRAMFS_MAXSIZE = "1048576"\n' >> "$b/conf/local.conf"
     fi
     cat > "$b/conf/bblayers.conf" <<EOF
-LCONF_VERSION = "7"
-BBPATH = "\${TOPDIR}"
-BBFILES ?= ""
+LCONF_VERSION = "8"
 BBLAYERS ?= "$SRC/oe-core/meta $SRC/meta-riscv $top/meta-vf2-selftest"
 EOF
     # The PowerVR DDK's unpack runs `git lfs install`, which fails beside a
